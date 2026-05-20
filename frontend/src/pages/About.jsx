@@ -110,7 +110,7 @@ function About() {
 
             <form onSubmit={handleSubmit}>
 
-              <div className="about-form-group">
+              <div className="about-form">
                 <label className="about-label">Full Name</label>
                 <input
                   type="text"
@@ -122,7 +122,7 @@ function About() {
                 />
               </div>
 
-              <div className="about-form-group">
+              <div className="about-form">
                 <label className="about-label">Email Address</label>
                 <input
                   type="email"
@@ -134,7 +134,7 @@ function About() {
                 />
               </div>
 
-              <div className="about-form-group">
+              <div className="about-form">
                 <label className="about-label">Message</label>
                 <textarea
                   name="message"

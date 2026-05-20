@@ -30,7 +30,7 @@
   border-radius: 15px;
   padding: 40px;
   margin-bottom: 60px;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+  box-shadow: 0 5px 20px #0000000D;
 }
 
 .story-img {
@@ -77,12 +77,12 @@
   background-color: #FAF6F1;
   border-radius: 15px;
   padding: 40px;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+  box-shadow: 0 5px 20px #0000000D;
   max-width: 650px;
   margin: 0 auto;
 }
 
-.about-form-group {
+.about-form {
   margin-bottom: 18px;
 }
 
@@ -107,7 +107,7 @@
 
 .about-input:focus {
   border-color: #967259;
-  box-shadow: 0 0 0 3px rgba(150, 114, 89, 0.15);
+  box-shadow: 0 0 0 3px #473526;
   outline: none;
 }
 
@@ -126,7 +126,7 @@
 
 .about-textarea:focus {
   border-color: #967259;
-  box-shadow: 0 0 0 3px rgba(150, 114, 89, 0.15);
+  box-shadow: 0 0 0 3px #473526;
   outline: none;
 }
 
