@@ -1,0 +1,113 @@
+.products-page {
+  min-height: 100vh;
+  background-color: #e7dbc9;
+  padding: 60px 0;
+}
+
+.products-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.products-header h1 {
+  font-family: 'Playfair Display', serif;
+  color: #38220F;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.products-header p {
+  color: #7F654F;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+
+.filter-section {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+.filter-btn {
+  background-color: #FAF6F1;
+  color: #38220F;
+  border: 1.5px solid #BA9E88;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.filter-btn:hover {
+  background-color: #967259;
+  color: #e7dbc9;
+  border-color: #967259;
+}
+
+.filter-btn.active {
+  background-color: #38220F;
+  color: #e7dbc9;
+  border-color: #38220F;
+}
+
+
+.prodcard {
+  background-color: #FAF6F1;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+  height: 100%;
+}
+
+.prodcard:hover {
+  transform: translateY(-5px);
+}
+
+.prodcard img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.prodcard-body {
+  padding: 20px;
+}
+
+.prodcard-body h5 {
+  font-family: 'Playfair Display', serif;
+  color: #38220F;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.prodcard-body p {
+  color: #7F654F;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.prodfooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.prodprice {
+  color: #967259;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.prodcategory-badge {
+  background-color: #e7dbc9;
+  color: #7F654F;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 20px;
+}

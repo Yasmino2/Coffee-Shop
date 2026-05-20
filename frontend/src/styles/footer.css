@@ -1,0 +1,62 @@
+.coffee-footer {
+  background-color: #38220F;
+  color: #DFCEB9;
+  padding: 50px 0 20px;
+  margin-top: 0px;
+}
+
+.footer-brand h5 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #BA9E88;
+}
+
+.footer-brand p {
+  color: #DFCEB9;
+  font-size: 16px;
+  font-family: 'Coroment Garamond', serif;
+}
+
+.footer-links h6,
+.footer-contact h6 {
+  color: #967259;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  font-family: 'Coroment Garamond', serif;
+}
+
+.footer-links ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+  color: #BA9E88;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links ul li a:hover {
+  color: #C8966C;
+}
+
+.footer-contact p {
+  color: #BA9E88;
+  font-size: 16px;
+  margin-bottom: 10px;
+  font-family: 'Coroment Garamond', serif;
+}
+
+.footer-bottom {
+  border-top: 1px solid #7F654F;
+  margin-top: 30px;
+  padding-top: 20px;
+  text-align: center;
+  color: #DFCEB9;
+  font-size: 16px;
+  font-family: 'Coroment Garamond', serif;
+}

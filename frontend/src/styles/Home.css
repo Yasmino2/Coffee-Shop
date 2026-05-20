@@ -1,0 +1,163 @@
+.background-section {
+  background-image: url('../assets/background.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.back-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.55);
+}
+
+.back-content {
+  position: relative;
+  z-index: 2;
+  color: #DFCEB9;
+}
+
+.back-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #e7dbc9;
+}
+
+.back-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #DFCEB9;
+}
+
+.hero-btn {
+  background-color: #967259;
+  color: #e7dbc9;
+  border: none;
+  padding: 12px 35px;
+  font-size: 1rem;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.hero-btn:hover {
+  background-color: #7F654F;
+  color: #e7dbc9;
+}
+
+
+.features-section {
+  padding: 80px 0;
+  background-color: #FAF6F1;
+}
+
+.features-section h2 {
+  font-family: 'Playfair Display', serif;
+  color: #38220F;
+  font-size: 2.2rem;
+  margin-bottom: 50px;
+}
+
+.feature-card {
+  text-align: center;
+  padding: 30px 20px;
+  border-radius: 15px;
+  background-color: #fff;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-card h5 {
+  font-family: 'Playfair Display', serif;
+  color: #38220F;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  color: #7F654F;
+  font-size: 0.95rem;
+}
+
+.our-menu {
+  padding: 80px 0;
+  background-color: #e7dbc9;
+}
+
+.our-menu h2 {
+  font-family: 'Playfair Display', serif;
+  color: #38220F;
+  font-size: 2.2rem;
+  margin-bottom: 50px;
+}
+
+.menu-card {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.menu-body {
+  padding: 20px;
+  background-color: #FAF6F1;
+}
+
+.menu-body h5 {
+  font-family: 'Playfair Display', serif;
+  color: #38220F;
+  font-weight: 700;
+}
+
+.menu-body p {
+  color: #7F654F;
+  font-size: 0.9rem;
+}
+
+.menu-body span {
+  color: #967259;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.view-menu-btn {
+  background-color: #38220F;
+  color: #DFCEB9;
+  border: none;
+  padding: 12px 35px;
+  font-size: 1rem;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: background 0.3s;
+  display: inline-block;
+  margin-top: 40px;
+}
+
+.view-menu-btn:hover {
+  background-color: #967259;
+  color: #e7dbc9;
+}
